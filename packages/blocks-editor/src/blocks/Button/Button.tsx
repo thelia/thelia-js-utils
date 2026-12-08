@@ -54,9 +54,7 @@ const BlockButtonComponent = ({
   };
 
   const onBlurLabel = (e: FocusEvent<HTMLInputElement>) => {
-    if (e.target.value) {
-      onUpdate({ ...data, label: e.target.value });
-    }
+    onUpdate({ ...data, label: e.target.value });
   };
 
   const onChangeUrl = (e: ChangeEvent<HTMLInputElement>) => {
@@ -64,9 +62,7 @@ const BlockButtonComponent = ({
   };
 
   const onBlurUrl = (e: FocusEvent<HTMLInputElement>) => {
-    if (e.target.value) {
-      onUpdate({ ...data, url: e.target.value });
-    }
+    onUpdate({ ...data, url: e.target.value });
   };
 
   const onChangeType = (e: ChangeEvent<HTMLSelectElement>) => {
